@@ -1,0 +1,35 @@
+name: Report a problem
+description: Something doesn't work, or a number looks wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Don't post your API key, the app you downloaded (your key is in it) or your email address.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If a hand or a number is wrong, the hand number helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Website
+        - HUD
+        - Uploading hands
+        - Table screener
+        - Subscription or payment
+        - Somewhere else
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Your computer
+      options:
+        - Mac
+        - Windows
+        - Something else

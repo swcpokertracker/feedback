@@ -1,0 +1,17 @@
+name: Suggest a feature
+description: Something you would like the tracker to do
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you write here is public. Please look through the other issues first. If someone already asked for it, give that a 👍 instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for?
